@@ -17,3 +17,24 @@ There is a lot of information in SAP, so the empty columns are hidden by default
 ![Comparison of visual size of the same table](https://ysychov.files.wordpress.com/2020/03/empty.png)
 Comparison of visual size of the same table
 
+Multilingualism. All languages installed in the system are supported. Column and table names are translated into the selected language. In addition, you can select technical field names as headings.
+![](https://ysychov.files.wordpress.com/2020/03/lang.png?w=1024)
+
+Graphical visualization of table links as in SE11 transaction.
+![](https://ysychov.files.wordpress.com/2020/03/graph.png?w=1024)
+
+To speed up the writing of technical tasks, the information about the fields from Data Dictionary is displayed. The SE11 transaction will be opened by clicking on it.
+![](https://ysychov.files.wordpress.com/2020/03/dictionary.png?w=1024)
+
+Double click on the selection field will open the standard help.
+![](https://ysychov.files.wordpress.com/2020/03/help.png)
+
+If you need to quickly track the relationships of several tables, you can select the entire column with the data of one table and drag it to the selection field of another table. The data in the source table columns are turned into buttons. In the receiver table, an inheritance indicator appears next to the column. In this way, you can revive a data model from several tables in just a minute.
+![](https://ysychov.files.wordpress.com/2020/03/dynamic.png)
+Double-click on all fields (blue link) will open a reference table with the contents by external key. The green links imply special processing:
+
+Double click on the personnel number will open the PA30 transaction.
+
+Doubleclick on the organizational management object will open the PP02 transaction.
+
+From table PA0001 you can go to HRP1000.
