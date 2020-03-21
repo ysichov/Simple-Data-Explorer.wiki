@@ -38,3 +38,15 @@ Double click on the personnel number will open the PA30 transaction.
 Doubleclick on the organizational management object will open the PP02 transaction.
 
 From table PA0001 you can go to HRP1000.
+![](https://ysychov.files.wordpress.com/2020/03/links.png)
+
+In the HRP1001, a double click on a linked object will automatically select it in the search parameters, allowing you to navigate through all internal objects links.
+
+Links to additional information on connecting objects in Organizational Management, as well as HRP1002 - HRT1002 connection are supported.
+![](https://ysychov.files.wordpress.com/2020/03/bu.png?w=1024)
+![](https://ysychov.files.wordpress.com/2020/03/hrp1002.png?w=1024)
+
+It supports drag & drop. You can drag one or more selected values from the table contents to the selection options of any table. 
+
+Easy installation. Source in one file. You have to create a program, copy the code and activate it.
+
