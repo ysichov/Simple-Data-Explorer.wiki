@@ -10,7 +10,7 @@ Basic capabilities:
 - **Each table has its own selection parameters**. It opens, closes with arrows icons. All standard search tools are connected, including specials for personnel numbers (PAXXXX-pernr fields) and organizational management objects (HRPXXXX tables).
 ![](https://ysychov.files.wordpress.com/2020/03/arrows.png)
 
-**Reactivity**  - update data as soon as you press Enter, select a function or select multiple data. You do not need to take a step back and lose context to change the selection conditions.
+**Reactivity**  - update data as soon as you enter your data. You do not need to take a step back and lose context to change the selection conditions.
 
 There is a lot of information in SAP, so the empty columns are hidden by default. You can display them if you like.
 
