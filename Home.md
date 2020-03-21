@@ -17,7 +17,7 @@ There is a lot of information in SAP, so the empty columns are hidden by default
 ![Comparison of visual size of the same table](https://ysychov.files.wordpress.com/2020/03/empty.png)
 Comparison of visual size of the same table
 
-**Multilingualism.** All languages installed in the system are supported. Column and table names are translated into the selected language. In addition, you can select technical field names as headings.
+**Multilingualism.** All languages installed in the system are supported. Column and table names are translated into the selected language. In addition, you can select technical field names as headings. The screenshot shows 4 options for displaying the table: 3 installed languages + technical field names option.
 ![](https://ysychov.files.wordpress.com/2020/03/lang.png?w=1024)
 
 **Graphical visualization of table links** as in SE11 transaction.
