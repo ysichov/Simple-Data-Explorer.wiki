@@ -31,11 +31,11 @@ Double click on the selection field will open the standard help.
 
 If you need to quickly track the relationships of several tables, you can select the entire column with the data of one table and drag it to the selection field of another table. The data in the source table columns are turned into buttons. In the receiver table, an inheritance indicator appears next to the column. In this way, you can revive a data model from several tables in just a minute.
 ![](https://ysychov.files.wordpress.com/2020/03/dynamic.png)
-Double-click on all fields (blue link) will open a reference table with the contents by external key. The green links imply special processing:
+Double click on all fields (blue link) will open a reference table with the contents by external key. The green links imply special processing:
 
 Double click on the personnel number will open the PA30 transaction.
 
-Doubleclick on the organizational management object will open the PP02 transaction.
+Double click on the organizational management object will open the PP02 transaction.
 
 From table PA0001 you can go to HRP1000.
 ![](https://ysychov.files.wordpress.com/2020/03/links.png)
