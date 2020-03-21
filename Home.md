@@ -1,5 +1,5 @@
 
-Simple Data Explorer
+# **Simple Data Explorer**
 
 Basic capabilities:
 
