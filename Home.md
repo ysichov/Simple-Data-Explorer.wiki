@@ -4,23 +4,23 @@
 Basic capabilities:
 
 
-- Multiple windows - you can open as many tables as you need or as much as your monitor resolution allows. You can open the same table multiple times.
+- **Multiple windows** - you can open as many tables as you need or as much as your monitor resolution allows. You can open the same table multiple times.
 ![](https://ysychov.files.wordpress.com/2020/03/first-2.png?w=1024)
 
-Each table has its own selection parameters. It opens, closes with arrows. All standard search tools are connected, including specials for table numbers and organizational management objects.
+- **Each table has its own selection parameters**. It opens, closes with arrows. All standard search tools are connected, including specials for table numbers and organizational management objects.
 ![](https://ysychov.files.wordpress.com/2020/03/arrows.png)
 
-Reactivity 🙂 - update data as soon as you press Enter, select a function or select multiple data. You do not need to take a step back and lose context to change the selection conditions.
+**Reactivity**  - update data as soon as you press Enter, select a function or select multiple data. You do not need to take a step back and lose context to change the selection conditions.
 
 There is a lot of information in SAP, so the empty columns are hidden by default. You can display them if you like.
 
 ![Comparison of visual size of the same table](https://ysychov.files.wordpress.com/2020/03/empty.png)
 Comparison of visual size of the same table
 
-Multilingualism. All languages installed in the system are supported. Column and table names are translated into the selected language. In addition, you can select technical field names as headings.
+**Multilingualism.** All languages installed in the system are supported. Column and table names are translated into the selected language. In addition, you can select technical field names as headings.
 ![](https://ysychov.files.wordpress.com/2020/03/lang.png?w=1024)
 
-Graphical visualization of table links as in SE11 transaction.
+**Graphical visualization of table links** as in SE11 transaction.
 ![](https://ysychov.files.wordpress.com/2020/03/graph.png?w=1024)
 
 To speed up the writing of technical tasks, the information about the fields from Data Dictionary is displayed. The SE11 transaction will be opened by clicking on it.
@@ -48,5 +48,5 @@ Links to additional information on connecting objects in Organizational Manageme
 
 It supports drag & drop. You can drag one or more selected values from the table contents to the selection options of any table. 
 
-Easy installation. Source in one file. You have to create a program, copy the code and activate it.
+**Easy installation**. Source in one file. You have to create a program, copy the code and activate it.
 
