@@ -48,5 +48,8 @@ Links to additional information on connecting objects in Organizational Manageme
 
 It supports drag & drop. You can drag one or more selected values from the table contents to the selection options of any table. 
 
+Payroll Clusters view added from table HRPY_RGDIR
+![](https://blogs.sap.com/wp-content/uploads/2020/03/PY.png)
+
 **Easy installation**. Source in one file. You have to create a program, copy the code and activate it.
 
